@@ -1,0 +1,8 @@
+streamlit
+PyPDF2
+nltk
+language-tool-python
+spacy
+scikit-learn
+pdfplumber
+fitz
